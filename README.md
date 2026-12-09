@@ -1,14 +1,3 @@
-```
-sudo mousepad /etc/nixos/configuration.nix
-sudo nixos-rebuild switch
-
-sudo nix-env --list-generations -p /nix/var/nix/profiles/system
-sudo nix-env --delete-generations +3 -p /nix/var/nix/profiles/system
-sudo nix-store --gc
-sudo nixos-rebuild boot
-```
-https://gnulinux.ch
-
 # Installation
 1. Mit dem grafischen Installer wie gewohnt installieren. Option: "allow unfree software" zulassen
 
@@ -39,3 +28,14 @@ git config --global user.email "nexusice1234@googlemail.com"
 ```
 git clone git@github.com:nexus-ice/nixos.git ./
 ```
+
+# NixOs Commands:
+```
+sudo nixos-rebuild switch
+sudo nix-env --list-generations -p /nix/var/nix/profiles/system
+sudo nix-env --delete-generations +3 -p /nix/var/nix/profiles/system
+sudo nix-store --gc
+sudo nixos-rebuild boot
+```
+# Guides:
+https://gnulinux.ch
