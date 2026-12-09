@@ -29,6 +29,13 @@ git config --global user.email "nexusice1234@googlemail.com"
 git clone git@github.com:nexus-ice/nixos.git ./
 ```
 
+# Just Commands zum Updaten des Systems
+```
+just update-push
+just pull-update
+just push
+```
+
 # NixOs Commands:
 ```
 sudo nixos-rebuild switch
