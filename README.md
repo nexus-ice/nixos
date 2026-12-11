@@ -13,18 +13,23 @@ chmod 600 ~/.ssh/config
 chmod 644 ~/.ssh/known_hosts
 ```
 
-4. Git temporär installieren
+4. SSH zu GitHub.com testen
+```
+ssh -T git@github.com
+```
+
+5. Git temporär installieren
 ```
 nix-shell -p git
 ```
 
-5. Git minimal konfigurieren
+6. Git minimal konfigurieren
 ```
 git config --global user.name "nexus-ice"
 git config --global user.email "nexusice1234@googlemail.com"
 ```
 
-6. Git ins Verzeichnis klonen
+7. Git ins Verzeichnis klonen
 ```
 git clone git@github.com:nexus-ice/nixos.git ./
 ```
