@@ -25,8 +25,8 @@ nix-shell -p git
 
 6. Git minimal konfigurieren
 ```
-git config --global user.name "nexus-ice"
-git config --global user.email "nexusice1234@googlemail.com"
+git config --global user.name "username"
+git config --global user.email "email-address"
 ```
 
 7. Git ins Verzeichnis klonen
